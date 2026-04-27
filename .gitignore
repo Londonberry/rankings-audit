@@ -1,6 +1,10 @@
-# Local Claude Code state
+# Local Claude Code state & project-scoped instructions
 .claude/
 CLAUDE.md
+
+# BMAD Method scaffolding & planning artifacts — internal, not product code
+_bmad/
+_bmad-output/
 
 # Editors / OS
 .DS_Store
