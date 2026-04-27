@@ -1,0 +1,26 @@
+# Local Claude Code state
+.claude/
+CLAUDE.md
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Local secrets / env
+.env
+.env.*
+!.env.example

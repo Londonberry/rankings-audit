@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rankings-audit"
+version = "0.1.0"
+description = "An audit of the opaque ranking systems used to seed high school playoffs across the United States."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Ben McDonald" }]
+requires-python = ">=3.10"
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "open-bethel",
+]
+
+[project.urls]
+Site = "https://rankingsaudit.com"
+Engine = "https://github.com/Londonberry/open-bethel"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rankings_audit"]
